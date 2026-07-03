@@ -78,13 +78,11 @@ I also enjoy learning about startups, software architecture, and building produc
 ## GitHub Stats
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abishekkvh&show_icons=true&theme=github_dark"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abishekkvh&layout=compact&theme=github_dark"/>
-
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abishekkvh&show_icons=true&theme=default&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abishekkvh&layout=compact&theme=default" />
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=abishekkvh&theme=github-dark"/>
+  <img src="https://streak-stats.demolab.com?user=abishekkvh&theme=default" />
 </p>
