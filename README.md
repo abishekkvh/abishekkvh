@@ -29,8 +29,6 @@ Backend, Full Stack Development, Algorithms, and building products that solve re
 
 I'm currently pursuing my **B.E. in Computer Science and Engineering** at **MEPCO Schlenk Engineering College**.
 
-I enjoy building software that goes beyond just working—I like understanding why systems are designed the way they are. Most of what I build revolves around backend services, APIs, full-stack applications, and algorithms.
-
 I'm actively preparing for **Software Development Engineer (SDE)** roles and internships where I can work on meaningful products and learn from experienced engineers.
 
 ## What I work with
@@ -40,16 +38,6 @@ I'm actively preparing for **Software Development Engineer (SDE)** roles and int
 - **Backend:** Node.js, Express.js
 - **Mobile:** React Native
 - **Databases:** MySQL, Oracle, MongoDB
-
----
-
-## Beyond Code
-
-Outside programming, I enjoy participating in hackathons, organizing technical events, and continuously exploring new technologies.
-
-I'm an **Office Bearer** in both the **Google Students Club** and the **IE(I) Association**, where I organize events, workshops, and technical activities.
-
-I also enjoy learning about startups, software architecture, and building products that solve real-world problems.
 
 ---
 
